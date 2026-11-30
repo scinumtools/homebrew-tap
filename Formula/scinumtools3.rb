@@ -1,8 +1,8 @@
 class Scinumtools3 < Formula
   desc "C++ toolkit for unit-aware scientific computation"
   homepage "https://github.com/scinumtools/snt3"
-  url "https://github.com/scinumtools/snt3/archive/refs/tags/v0.10.2.tar.gz"
-  sha256 "44690c07c324e016495ca73b017c92c9e65bcfefba23f8ca9daacbd9fe12cd3b"
+  url "https://github.com/scinumtools/snt3/archive/refs/tags/v0.11.0.tar.gz"
+  sha256 "2d48eff486f271776c91650ecaa800adb12153c0f1a0662663d860ff222eec15"
   license "MIT"
   head "https://github.com/scinumtools/snt3.git", branch: "main"
 
